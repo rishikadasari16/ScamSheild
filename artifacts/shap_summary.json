@@ -1,0 +1,44 @@
+{
+  "global_importance": [
+    {
+      "feature": "num__amount_to_balance_ratio",
+      "importance": 6.48372220993042
+    },
+    {
+      "feature": "num__oldbalanceOrg",
+      "importance": 2.0729007720947266
+    },
+    {
+      "feature": "num__amount",
+      "importance": 1.4773049354553223
+    },
+    {
+      "feature": "num__oldbalanceDest",
+      "importance": 1.2178845405578613
+    },
+    {
+      "feature": "num__drains_account",
+      "importance": 0.9455145597457886
+    },
+    {
+      "feature": "num__hour_of_day",
+      "importance": 0.7374173402786255
+    },
+    {
+      "feature": "num__dest_balance_zero",
+      "importance": 0.49635177850723267
+    },
+    {
+      "feature": "num__day",
+      "importance": 0.4855037331581116
+    },
+    {
+      "feature": "num__log_amount",
+      "importance": 0.39688369631767273
+    },
+    {
+      "feature": "type__type_CASH_OUT",
+      "importance": 0.2581131160259247
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "routes": [
+    { "path": "/", "title": "Overview" },
+    { "path": "/score", "title": "Score a Payment" },
+    { "path": "/monitor", "title": "Transaction Monitor" },
+    { "path": "/performance", "title": "Model Performance" },
+    { "path": "/how-it-works", "title": "How It Works" }
+  ]
+}

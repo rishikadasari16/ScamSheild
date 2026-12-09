@@ -1,0 +1,17 @@
+{
+  "logistic_regression": {
+    "validation_pr_auc": 0.910992539474701
+  },
+  "xgboost": {
+    "validation_pr_auc": 0.9935341970852889
+  },
+  "selected_model": "xgboost",
+  "test": {
+    "pr_auc": 0.9958462217253671,
+    "precision_at_0_5": 0.9506079027355623,
+    "recall_at_0_5": 0.9992012779552716,
+    "f1_at_0_5": 0.9742990654205608,
+    "test_rows": 37979,
+    "test_fraud": 1252
+  }
+}
